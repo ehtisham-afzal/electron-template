@@ -15,7 +15,7 @@ export function AppTitle() {
         </div>
         <div className="relative grid flex-1 text-start text-sm leading-tight rtl:text-end">
           <span className="overflow-visible truncate font-semibold text-lg">
-            Ledgerly
+            Template
           </span>
           <Badge
             className="absolute -top-1 left-18 rounded-none rtl:right-18 rtl:left-auto"

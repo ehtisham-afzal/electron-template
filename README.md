@@ -1,4 +1,4 @@
-# ledgerly-electron
+# Template-electron
 
 An Electron application with React and TypeScript
 

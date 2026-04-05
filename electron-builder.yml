@@ -1,5 +1,5 @@
 appId: com.electron.app
-productName: ledgerly-electron
+productName: Template-electron
 directories:
   buildResources: build
 files:
@@ -12,7 +12,7 @@ files:
 asarUnpack:
   - resources/**
 win:
-  executableName: ledgerly-electron
+  executableName: Template-electron
 nsis:
   artifactName: ${name}-${version}-setup.${ext}
   shortcutName: ${productName}

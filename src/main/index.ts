@@ -27,7 +27,7 @@ function createWindow(): void {
     show: false,
     autoHideMenuBar: true,
     // ...(process.platform === "linux" ? { icon } : {}),
-    title: "Ledgerly",
+    title: "Template",
     ...(process.platform === "win32"
       ? {
           titleBarOverlay: getInitialWindowOverlay(),
